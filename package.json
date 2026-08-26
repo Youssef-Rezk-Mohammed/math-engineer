@@ -27,6 +27,7 @@
 	"dependencies": {
 		"better-auth": "^1.7.1",
 		"better-sqlite3": "^12.11.1",
-		"drizzle-orm": "^0.45.2"
+		"drizzle-orm": "^0.45.2",
+		"lucide-svelte": "^1.0.1"
 	}
 }

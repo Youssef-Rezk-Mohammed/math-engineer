@@ -1,15 +1,16 @@
 <script lang="ts">
 	import { page } from '$app/stores';
+	import { Video, FileText, BarChart3, Trophy, Calculator, MessagesSquare } from 'lucide-svelte';
 
 	let { data } = $props();
 
 	const features = [
-		{ icon: '🎬', title: 'فيديوهات شرح تفصيلي', text: 'لكل درس بأسلوب سهل وممتع يناسب كل المستويات.' },
-		{ icon: '📝', title: 'امتحانات تفاعلية', text: 'بعد كل درس علشان تقيس مستواك فعلياً.' },
-		{ icon: '📊', title: 'تقارير أداء شهرية', text: 'تساعدك تتابع تطورك خطوة بخطوة.' },
-		{ icon: '🏆', title: 'نظام جوائز وتكريمات', text: 'للمجتهدين والمتفوقين على طول السنة.' },
-		{ icon: '🧮', title: 'حل بنوك أسئلة ضخمة', text: 'تدريب وتطبيق على أعلى مستويات الأسئلة.' },
-		{ icon: '💬', title: 'دعم فني وتعليمي مستمر', text: 'لو محتاج تسأل أو مش فاهم حاجة.' }
+		{ icon: Video, title: 'فيديوهات شرح تفصيلي', text: 'لكل درس بأسلوب سهل وممتع يناسب كل المستويات.' },
+		{ icon: FileText, title: 'امتحانات تفاعلية', text: 'بعد كل درس علشان تقيس مستواك فعلياً.' },
+		{ icon: BarChart3, title: 'تقارير أداء شهرية', text: 'تساعدك تتابع تطورك خطوة بخطوة.' },
+		{ icon: Trophy, title: 'نظام جوائز وتكريمات', text: 'للمجتهدين والمتفوقين على طول السنة.' },
+		{ icon: Calculator, title: 'حل بنوك أسئلة ضخمة', text: 'تدريب وتطبيق على أعلى مستويات الأسئلة.' },
+		{ icon: MessagesSquare, title: 'دعم فني وتعليمي مستمر', text: 'لو محتاج تسأل أو مش فاهم حاجة.' }
 	];
 	const egp = (n: number) => n.toLocaleString('ar-EG') + ' جنيهاً';
 </script>
@@ -83,7 +84,7 @@
 		<div class="feature-grid">
 			{#each features as f}
 				<div class="card feature">
-					<span class="feature__icon">{f.icon}</span>
+					<span class="feature__icon"><f.icon size={30} /></span>
 					<h3>{f.title}</h3>
 					<p>{f.text}</p>
 				</div>
@@ -172,7 +173,7 @@
 
 	.feature-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
 	.feature { padding: 26px; }
-	.feature__icon { font-size: 34px; display: block; margin-bottom: 10px; }
+	.feature__icon { display: inline-grid; place-items: center; width: 56px; height: 56px; border-radius: 14px; margin-bottom: 14px; background: linear-gradient(135deg, var(--color-navy), var(--color-navy-2)); color: var(--color-gold); }
 	.feature h3 { font-size: 18px; }
 	.feature p { color: var(--color-muted); margin: 0; font-size: 15px; }
 

@@ -5,11 +5,25 @@ Thumbs.db
 
 # env / secrets
 .env
-*.local
+.env.*
+!.env.example
+!.env.test
 
 # node
 node_modules/
 
-# python
-__pycache__/
-*.pyc
+# SvelteKit build output
+.svelte-kit/
+/build/
+/.svelte-kit
+
+# Cloudflare
+.wrangler/
+.dev.vars
+
+# Vite
+vite.config.js.timestamp-*
+vite.config.ts.timestamp-*
+
+# Logs
+*.log
