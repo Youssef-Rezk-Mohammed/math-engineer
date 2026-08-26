@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { Video, Clock } from 'lucide-svelte';
 	let { data, form } = $props();
 </script>
 
@@ -26,7 +27,7 @@
 					<span class="no">{l.orderNo}</span>
 					<span class="lt">{l.titleAr}</span>
 					{#if l.isSample}<span class="tag">مجاني</span>{/if}
-					<span class="stat">{l.streamUid ? '🎬 جاهز' : '⏳ بلا فيديو'}</span>
+					<span class="stat">{#if l.streamUid}<span class="stat__ok"><Video size={13} /> جاهز</span>{:else}<span class="stat__wait"><Clock size={13} /> بلا فيديو</span>{/if}</span>
 				</li>
 			{/each}
 		</ul>
@@ -48,4 +49,6 @@
 	.lesson-admin .lt { flex: 1; font-weight: 600; }
 	.tag { color: #1f9d6b; font-weight: 700; font-size: 13px; }
 	.stat { color: var(--color-muted); font-size: 13px; }
+	.stat__ok { display: inline-flex; align-items: center; gap: 4px; color: #1f9d6b; font-weight: 600; }
+	.stat__wait { display: inline-flex; align-items: center; gap: 4px; color: var(--color-muted); }
 </style>

@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { Lock } from 'lucide-svelte';
 	let { data } = $props();
 	const egp = (n: number) => n.toLocaleString('ar-EG') + ' جنيهاً';
 </script>
@@ -45,7 +46,7 @@
 						{#if data.enrolled || l.isSample}
 							<a class="btn btn--outline" href={`/courses/${data.course.id}/lessons/${l.id}`}>شاهد</a>
 						{:else}
-							<span class="lock">🔒 مشترك</span>
+							<span class="lock"><Lock size={14} /> مشترك</span>
 						{/if}
 					{:else}
 						<span class="soon">قريباً</span>

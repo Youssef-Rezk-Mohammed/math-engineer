@@ -4,7 +4,7 @@
 
 <section class="section">
 	<div class="container">
-		<h1 class="dash-h1">أهلاً، {data.name} 👋</h1>
+		<h1 class="dash-h1">أهلاً، {data.name}</h1>
 		<h2 class="section-title">كورساتي</h2>
 		<div class="course-grid">
 			{#each data.myCourses as { course, total, pct }}

@@ -15,6 +15,7 @@
 	--color-border: #e2e8f4;
 	--success: #1f9d6b;
 	--price-now: var(--color-navy);
+	--bg: var(--color-surface);
 
 	--font-ar: 'Tajawal', 'Cairo', system-ui, sans-serif;
 	--font-head: 'Cairo', 'Tajawal', sans-serif;
@@ -27,6 +28,7 @@
 	--color-muted: #9fb0d4;
 	--color-border: #233563;
 	--price-now: var(--color-gold);
+	--bg: var(--color-surface);
 }
 
 html {
@@ -42,6 +44,8 @@ body {
 	-webkit-font-smoothing: antialiased;
 	transition: background 0.3s ease, color 0.3s ease;
 }
+
+.container { width: 100%; max-width: 1120px; margin-inline: auto; padding-inline: 20px; }
 
 h1, h2, h3, h4 {
 	font-family: var(--font-head);
