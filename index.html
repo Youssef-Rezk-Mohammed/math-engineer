@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>المهندس في الرياضيات | أ. رزق العسكري</title>
+  <meta name="description" content="منصة المهندس في الرياضيات مع أ. رزق العسكري — شرح رياضيات ثانوي (أولى، تانية، تالتة) بأسلوب مبسط، كورسات، امتحانات تفاعلية ولوحة شرف للمتفوقين." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top utility bar -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <span class="topbar__phone">📞 <a href="tel:+201000000000">0100 000 0000</a></span>
+      <span class="topbar__social">
+        <a href="#" aria-label="Facebook">FB</a>
+        <a href="#" aria-label="YouTube">YT</a>
+        <a href="#" aria-label="WhatsApp">WA</a>
+      </span>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a class="brand" href="#top">
+        <span class="brand__mark">∑</span>
+        <span class="brand__text">
+          <strong>المهندس في الرياضيات</strong>
+          <small>أ. رزق العسكري</small>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#home">الرئيسية</a>
+        <a href="#courses">الكورسات</a>
+        <a href="#years">السنوات</a>
+        <a href="#honor">لوحة الشرف</a>
+        <a href="#contact">تواصل معنا</a>
+      </nav>
+
+      <div class="header__actions">
+        <button class="icon-btn" id="searchToggle" aria-label="بحث">🔍</button>
+        <button class="icon-btn" id="themeToggle" aria-label="تبديل الوضع">🌙</button>
+        <a class="btn btn--ghost" href="#login">دخول</a>
+        <a class="btn btn--primary" href="#register">حساب جديد</a>
+        <button class="icon-btn nav-toggle" id="navToggle" aria-label="القائمة">☰</button>
+      </div>
+    </div>
+
+    <div class="search-bar" id="searchBar" hidden>
+      <div class="container">
+        <input type="search" id="searchInput" placeholder="ابحث في الكورسات (مثال: تفاضل، جبر، ثالثة ثانوي)…" />
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="container hero__inner">
+      <div class="hero__text">
+        <p class="hero__eyebrow">منصة الرياضيات الأولى لطلاب الثانوية</p>
+        <h1 class="hero__title">رحلتك في <span>الرياضيات</span> تبدأ من هنا</h1>
+        <p class="hero__sub">مع <strong>أ. رزق العسكري</strong> — «المهندس في الرياضيات» — شرح مبسط،
+          تدريب على بنوك أسئلة حقيقية، ومتابعة مستمرة لمستواك في أولى، تانية وتالتة ثانوي.</p>
+        <div class="hero__cta">
+          <a class="btn btn--primary btn--lg" href="#register">سجّل وخد أول خطوة</a>
+          <a class="btn btn--outline btn--lg" href="#courses">شوف الكورسات</a>
+        </div>
+        <div class="hero__stats">
+          <div><strong id="statStudents">+1200</strong><span>طالب وطالبة</span></div>
+          <div><strong>3</strong><span>سنوات دراسية</span></div>
+          <div><strong>24/7</strong><span>دعم ومتابعة</span></div>
+        </div>
+      </div>
+      <div class="hero__art" aria-hidden="true">
+        <div class="math-float m1">∫</div>
+        <div class="math-float m2">π</div>
+        <div class="math-float m3">√</div>
+        <div class="math-float m4">θ</div>
+        <div class="math-float m5">∞</div>
+        <div class="math-card">x² + y² = r²</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About platform -->
+  <section class="section about" id="about">
+    <div class="container about__inner">
+      <h2 class="section__title">منصة المهندس في الرياضيات</h2>
+      <p class="about__lead">
+        منصة تعليمية مصممة لمساعدة طلاب الثانوية العامة والأزهرية على إتقان مادة الرياضيات
+        بأسلوب مبسط قائم على طرق التعليم الحديثة، تناسب جميع المستويات — من الأساسيات وحتى
+        التدريب على أعلى مستويات بنوك الأسئلة للاستعداد للامتحانات.
+      </p>
+    </div>
+  </section>
+
+  <!-- Suggested courses -->
+  <section class="section courses" id="courses">
+    <div class="container">
+      <div class="section__head">
+        <h2 class="section__title">الكورسات المُقترحة</h2>
+        <p class="section__sub">اختَر من أفضل الكورسات المقترحة من عيلة المهندس</p>
+      </div>
+      <div class="course-grid" id="courseGrid"><!-- rendered by script.js --></div>
+      <p class="empty" id="courseEmpty" hidden>لا توجد كورسات مطابقة لبحثك.</p>
+    </div>
+  </section>
+
+  <!-- Why join -->
+  <section class="section features" id="features">
+    <div class="container">
+      <div class="section__head">
+        <h2 class="section__title">ليه المهندس في الرياضيات؟</h2>
+        <p class="section__sub">تجربة تعليمية متكاملة مصممة عشانك</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature"><span class="feature__icon">🎬</span><h3>فيديوهات شرح تفصيلي</h3><p>لكل درس بأسلوب سهل وممتع يناسب كل المستويات.</p></div>
+        <div class="feature"><span class="feature__icon">📝</span><h3>امتحانات تفاعلية</h3><p>بعد كل درس علشان تقيس مستواك فعلياً.</p></div>
+        <div class="feature"><span class="feature__icon">📊</span><h3>تقارير أداء شهرية</h3><p>تساعدك تتابع تطورك خطوة بخطوة.</p></div>
+        <div class="feature"><span class="feature__icon">🏆</span><h3>نظام جوائز وتكريمات</h3><p>للمجتهدين والمتفوقين على طول السنة.</p></div>
+        <div class="feature"><span class="feature__icon">🧮</span><h3>حل بنوك أسئلة ضخمة</h3><p>تدريب وتطبيق على أعلى مستويات الأسئلة.</p></div>
+        <div class="feature"><span class="feature__icon">💬</span><h3>دعم فني وتعليمي مستمر</h3><p>لو محتاج تسأل أو مش فاهم حاجة.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Grade years -->
+  <section class="section years" id="years">
+    <div class="container">
+      <div class="section__head">
+        <h2 class="section__title">كل السنين الدراسية؟</h2>
+        <p class="section__sub">لطلاب مصر — ابتداءً من أولى حتى تالتة ثانوي</p>
+      </div>
+      <div class="year-grid">
+        <a class="year-card" href="#courses">
+          <span class="year-card__num">١</span>
+          <h3>الصف الأول الثانوي</h3>
+          <p>أساس قوي في الجبر والتفاضل والإحصاء.</p>
+          <span class="year-card__cta">الدخول لكل الكورسات ←</span>
+        </a>
+        <a class="year-card" href="#courses">
+          <span class="year-card__num">٢</span>
+          <h3>الصف الثاني الثانوي</h3>
+          <p>تفاضل وتكامل، هندسة تحليلية ومتواليات.</p>
+          <span class="year-card__cta">الدخول لكل الكورسات ←</span>
+        </a>
+        <a class="year-card" href="#courses">
+          <span class="year-card__num">٣</span>
+          <h3>الصف الثالث الثانوي</h3>
+          <p>استعداد شامل لامتحانات الثانوية العامة.</p>
+          <span class="year-card__cta">الدخول لكل الكورسات ←</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Honor board -->
+  <section class="section honor" id="honor">
+    <div class="container">
+      <div class="section__head">
+        <h2 class="section__title">لوحة الشرف</h2>
+        <p class="section__sub">نحتفي بتميز طلابنا المتفوقين — ذاكر كويس وهات درجتك كاملة</p>
+      </div>
+      <div class="honor__stats">
+        <div class="honor-stat"><strong>+20</strong><span>طالب مكرّم</span></div>
+        <div class="honor-stat"><strong>4</strong><span>دفعات</span></div>
+        <div class="honor-stat"><strong>100%</strong><span>التزام بالمتابعة</span></div>
+      </div>
+      <div class="tier-grid" id="honorGrid"><!-- rendered by script.js --></div>
+      <div class="honor__cta">
+        <a class="btn btn--outline" href="#register">انضم لعيلة المهندس</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section contact" id="contact">
+    <div class="container contact__inner">
+      <div class="contact__text">
+        <h2 class="section__title">تواصل معنا</h2>
+        <p>عندك سؤال أو محتاج تسجل؟ كلمنا على طول على أي قناة من قنواتنا.</p>
+        <ul class="contact__list">
+          <li>📞 <a href="tel:+201000000000">0100 000 0000</a></li>
+          <li>💬 <a href="https://wa.me/201000000000">واتساب: رزق العسكري</a></li>
+          <li>🌐 <a href="#">فيسبوك: المهندس في الرياضيات</a></li>
+          <li>▶️ <a href="#">يوتيوب: قناة المهندس</a></li>
+        </ul>
+      </div>
+      <form class="contact__form" id="contactForm" novalidate>
+        <input type="text" name="name" placeholder="اسمك" required />
+        <input type="tel" name="phone" placeholder="رقم الهاتف" required />
+        <textarea name="msg" rows="4" placeholder="رسالتك"></textarea>
+        <button class="btn btn--primary" type="submit">إرسال</button>
+        <p class="form-note" id="formNote" hidden></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="brand__mark">∑</span>
+        <div>
+          <strong>المهندس في الرياضيات</strong>
+          <small>أ. رزق العسكري — رياضيات ثانوي</small>
+        </div>
+      </div>
+      <nav class="footer__nav">
+        <a href="#home">الرئيسية</a>
+        <a href="#courses">الكورسات</a>
+        <a href="#years">السنوات</a>
+        <a href="#honor">لوحة الشرف</a>
+        <a href="#contact">تواصل معنا</a>
+      </nav>
+      <div class="footer__social">
+        <a href="#">FB</a><a href="#">YT</a><a href="#">WA</a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container">© <span id="year"></span> المهندس في الرياضيات — جميع الحقوق محفوظة.</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

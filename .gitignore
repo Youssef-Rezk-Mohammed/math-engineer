@@ -1,0 +1,15 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+
+# env / secrets
+.env
+*.local
+
+# node
+node_modules/
+
+# python
+__pycache__/
+*.pyc
