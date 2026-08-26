@@ -1,0 +1,83 @@
+/* =========================================================
+   المهندس في الرياضيات — design tokens (navy + gold)
+   Plain CSS (no Tailwind). Light + dark via [data-theme].
+   ========================================================= */
+
+:root {
+	--color-navy: #0d1b3e;
+	--color-navy-2: #152a5e;
+	--color-gold: #f4b400;
+	--color-gold-soft: #ffe08a;
+	--color-ink: #16203a;
+	--color-muted: #5b6b8c;
+	--color-surface: #ffffff;
+	--color-surface-2: #eef2f9;
+	--color-border: #e2e8f4;
+	--success: #1f9d6b;
+	--price-now: var(--color-navy);
+
+	--font-ar: 'Tajawal', 'Cairo', system-ui, sans-serif;
+	--font-head: 'Cairo', 'Tajawal', sans-serif;
+}
+
+[data-theme='dark'] {
+	--color-surface: #111c3a;
+	--color-surface-2: #16234a;
+	--color-ink: #eaf0ff;
+	--color-muted: #9fb0d4;
+	--color-border: #233563;
+	--price-now: var(--color-gold);
+}
+
+html {
+	direction: rtl;
+	scroll-behavior: smooth;
+}
+
+body {
+	background: var(--color-surface-2);
+	color: var(--color-ink);
+	font-family: var(--font-ar);
+	line-height: 1.7;
+	-webkit-font-smoothing: antialiased;
+	transition: background 0.3s ease, color 0.3s ease;
+}
+
+h1, h2, h3, h4 {
+	font-family: var(--font-head);
+	line-height: 1.25;
+}
+
+/* Reusable component classes */
+.btn {
+	display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
+	padding: 0.7rem 1.25rem; border-radius: 999px; font-weight: 700;
+	font-family: var(--font-head); cursor: pointer; border: 2px solid transparent;
+	transition: transform 0.15s ease, box-shadow 0.2s ease, background 0.2s ease;
+	white-space: nowrap; text-decoration: none;
+}
+.btn:hover { transform: translateY(-2px); }
+.btn--primary { background: var(--color-gold); color: #1c1400; box-shadow: 0 8px 20px rgba(244, 180, 0, 0.35); }
+.btn--outline { background: transparent; border-color: var(--color-navy); color: var(--color-navy); }
+[data-theme='dark'] .btn--outline { border-color: var(--color-gold); color: var(--color-gold); }
+.btn--ghost { background: transparent; color: var(--color-muted); }
+.btn--lg { padding: 0.9rem 1.75rem; font-size: 1.05rem; }
+
+.card {
+	background: var(--color-surface); border: 1px solid var(--color-border);
+	border-radius: 18px; box-shadow: 0 10px 30px rgba(13, 27, 62, 0.08);
+	transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+[data-theme='dark'] .card { box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35); }
+.card:hover { transform: translateY(-6px); box-shadow: 0 18px 50px rgba(13, 27, 62, 0.16); }
+[data-theme='dark'] .card:hover { box-shadow: 0 18px 50px rgba(0, 0, 0, 0.5); }
+
+.section-title { font-size: clamp(1.5rem, 3.5vw, 2.25rem); font-weight: 800; position: relative; display: inline-block; }
+.section-title::after {
+	content: ''; display: block; width: 64px; height: 4px;
+	background: var(--color-gold); border-radius: 4px; margin: 12px auto 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	* { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}

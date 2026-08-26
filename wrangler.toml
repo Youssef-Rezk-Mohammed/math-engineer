@@ -1,0 +1,18 @@
+name = "math-engineer"
+compatibility_date = "2025-08-01"
+pages_build_output_dir = ".svelte-kit/cloudflare"
+
+# D1 database (SQLite-on-Cloudflare, free 5GB)
+[[d1_databases]]
+binding = "DB"
+database_name = "math-engineer-db"
+database_id = "REPLACE_WITH_D1_ID"   # set after `wrangler d1 create`
+
+# R2 bucket for lesson video source files & documents
+[[r2_buckets]]
+binding = "MEDIA"
+bucket_name = "math-engineer-media"
+
+# Cloudflare Stream (video delivery). Bound via account; configured in dashboard.
+[vars]
+STREAM_ACCOUNT = "REPLACE_WITH_CF_ACCOUNT_ID"
